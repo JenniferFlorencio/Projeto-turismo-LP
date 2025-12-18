@@ -1,0 +1,74 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #6f8392;
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+
+.banner {
+  height: 280px;
+  background-image: url("assets/bg-Paris.webp");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+
+.banner h1 {
+  font-size: 2.5rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 12px 24px;
+  border-radius: 6px;
+}
+
+
+h2,
+h3 {
+  text-align: center;
+  line-height: 10px;
+  padding: 10px;
+  margin: 10px;
+}
+
+p {
+  text-align: center;
+}
+
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #5c6f7d;
+  color: white;
+}
+
+.destination-content {
+  background-color: #ffffff;
+  color: #333;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.destination-content h3 {
+  margin-bottom: 10px;
+}
